@@ -3,7 +3,7 @@
 
 Proof-of-concept experiment with the **Meltdown** (CVE-2017-5754) and **Spectre**
 (CVE-2017-5753) transient-execution attacks, for the Computer Architecture course.
-The full write-up is in [`meltdown_report.pdf`](meltdown_report.pdf).
+The full write-up is in [`Meltdown Report.pdf`](Meltdown Report.pdf).
 
 ## What this is
 
