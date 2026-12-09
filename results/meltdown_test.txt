@@ -1,0 +1,2 @@
+Expect: [32;1m(insert random quote here)[0m
+   Got: [33;1m((" er   >N:C$ !%#$  ?1 %)[0m
